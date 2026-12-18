@@ -1,51 +1,45 @@
-/* Reset & base */
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
 body {
+  margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #f5f5f5;
-  color: #333;
-  line-height: 1.6;
+  background: #f0f4f8;
+  color: #243047;
 }
 
-/* Container */
-.container {
-  max-width: 1100px;
-  margin: 0 auto;
+header, footer {
+  text-align: center;
   padding: 20px;
+  background: #2563eb;
+  color: white;
 }
 
-/* Card */
 .card {
-  background: #fff;
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
   border-radius: 12px;
-  padding: 24px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 16px #0002;
 }
 
-/* Button */
-.btn {
+.button {
   display: inline-block;
-  background-color: #1c6ea4;
-  color: #fff;
-  padding: 10px 25px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.3s;
+  padding: 12px 20px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
 }
 
-.btn:hover {
-  background-color: #145a8a;
+.button:hover {
+background: #1d4ed8;
 }
 
-/* Responsive grid */
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 20px;
-}   
+@media (max-width: 540px) {
+  .card {
+    margin: 24px 16px;
+  }
+}
